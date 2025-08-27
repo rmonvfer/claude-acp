@@ -1,0 +1,23 @@
+{
+  "name": "claude-acp-bridge",
+  "version": "0.1.0",
+  "description": "ACP (Agent Client Protocol) bridge for Claude Code SDK",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.3.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1.0.93"
+  }
+}
